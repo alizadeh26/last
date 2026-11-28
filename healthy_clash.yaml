@@ -98,12 +98,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 | RUS 4
   - 🇷🇺 俄罗斯 | RUS 3
   - 🇸🇦 SA_46
-- name: REGION-AS
-  type: url-test
-  url: https://cp.cloudflare.com/generate_204
-  interval: 300
-  proxies:
-  - 🇸🇦 SA_46
 - name: REGION-EU
   type: url-test
   url: https://cp.cloudflare.com/generate_204
@@ -111,7 +105,6 @@ proxy-groups:
   proxies:
   - 🇩🇪 德国 | DEU 4
   - 🇩🇪 德国 | DEU 5
-  - 🇷🇺 俄罗斯 | RUS 4
   - 🇷🇺 俄罗斯 | RUS 3
 rules:
 - MATCH,AUTO
