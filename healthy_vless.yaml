@@ -5,6 +5,36 @@ mode: Rule
 log-level: silent
 proxies:
 - name: 🇩🇪 德国 | DEU 4
+  server: sandstone.gerqix.online
+  port: 443
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  tls: true
+  alpn:
+  - h2
+  servername: sandstone.gerqix.online
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: glush.de6.v1
+  udp: true
+- name: 🇩🇪 德国 | DEU 6
+  server: pebble.gerqix.online
+  port: 443
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  tls: true
+  alpn:
+  - h2
+  servername: windlass.gerqix.online
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: glush.de2.v1
+  udp: true
+- name: 🇩🇪 德国 | DEU 11
   server: cobblestone.merlano.monster
   port: 443
   type: vless
@@ -19,7 +49,7 @@ proxies:
     grpc-mode: gun
     grpc-service-name: glush.de5.v1
   udp: true
-- name: 🇩🇪 德国 | DEU 5
+- name: 🇩🇪 德国 | DEU 9
   server: woodgrain.filnex.baby
   port: 443
   type: vless
@@ -35,7 +65,7 @@ proxies:
     headers:
       Host: woodgrain.filnex.baby
   udp: true
-- name: 🇷🇺 俄罗斯 | RUS 4
+- name: 🇷🇺 俄罗斯 | RUS 5
   server: vps3.nemnogogo.com
   port: 443
   type: vless
@@ -50,33 +80,6 @@ proxies:
     grpc-mode: gun
     grpc-service-name: mobile.api.Event
   udp: true
-- name: 🇷🇺 俄罗斯 | RUS 3
-  server: sandstone.gerqix.online
-  port: 443
-  type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  tls: true
-  alpn:
-  - h2
-  servername: sandstone.gerqix.online
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: glush.de6.v1
-  udp: true
-- name: 🇸🇦 SA_46
-  server: platform128.golnamakcert.top
-  port: 80
-  type: vless
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  tls: false
-  network: ws
-  ws-opts:
-    path: /platform128
-    headers:
-      Host: platform128.halalkhor.info
-  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -84,9 +87,9 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇩🇪 德国 | DEU 4
-  - 🇩🇪 德国 | DEU 5
-  - 🇷🇺 俄罗斯 | RUS 4
-  - 🇷🇺 俄罗斯 | RUS 3
-  - 🇸🇦 SA_46
+  - 🇩🇪 德国 | DEU 6
+  - 🇩🇪 德国 | DEU 11
+  - 🇩🇪 德国 | DEU 9
+  - 🇷🇺 俄罗斯 | RUS 5
 rules:
 - MATCH,AUTO
