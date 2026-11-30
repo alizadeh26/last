@@ -4,20 +4,23 @@ allow-lan: true
 mode: Rule
 log-level: silent
 proxies:
-- name: 🇭🇰 香港 | HKG 3
-  server: 47.244.120.197
-  port: 23026
+- name: 🇺🇸 美国 | USA 5
+  server: avgobeat.org
+  port: 443
   type: vmess
-  uuid: b9de1bc9-baa7-41ac-86f7-ccd59695cb21
+  uuid: ee716238-0808-4db5-a6be-145dab475114
   alterId: 0
   cipher: auto
-  tls: false
+  tls: true
+  alpn:
+  - ''
   skip-cert-verify: true
+  servername: avgobeat.org
   network: ws
   ws-opts:
-    path: /arki
+    path: /linkvws
     headers:
-      Host: 47.244.120.197
+      Host: avgobeat.org
   udp: true
 proxy-groups:
 - name: AUTO
@@ -25,6 +28,6 @@ proxy-groups:
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇰 香港 | HKG 3
+  - 🇺🇸 美国 | USA 5
 rules:
 - MATCH,AUTO
