@@ -4,63 +4,42 @@ allow-lan: true
 mode: Rule
 log-level: silent
 proxies:
-- name: 🇳🇱 荷兰 | NLD 5
-  server: 185.134.203.106
-  port: 443
-  type: vless
-  uuid: cfa7fab8-9aef-4291-b4a2-9b0fd464457a
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
-    short-id: db04ce8bdb8900f1
-  servername: 1.3.3.7
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: 🇳🇱 荷兰 | NLD 8
-  server: nl.alpheratzz.org
-  port: 8443
-  type: vless
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  tls: true
-  alpn:
-  - h2
-  flow: xtls-rprx-vision
-  servername: api-v1-6b09ce88.vmagnum.win
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: 🇷🇺 俄罗斯 | RUS 5
-  server: vps3.nemnogogo.com
-  port: 443
-  type: vless
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-  tls: true
-  servername: vps3.nemnogogo.com
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: mobile.api.Event
-  udp: true
-- name: 🇺🇸 美国 | USA 5
-  server: avgobeat.org
+- name: 🇯🇵 日本 | JPN 6
+  server: 116.206.92.180
   port: 443
   type: vmess
-  uuid: ee716238-0808-4db5-a6be-145dab475114
+  uuid: a7e26545-0fb8-4d50-94bc-3740d57a33e8
   alterId: 0
   cipher: auto
-  tls: true
+  tls: false
   alpn:
   - ''
   skip-cert-verify: true
-  servername: avgobeat.org
-  network: ws
-  ws-opts:
-    path: /linkvws
-    headers:
-      Host: avgobeat.org
+  udp: true
+- name: 🇳🇱 荷兰 | NLD 4
+  server: data5.inboxlv.app
+  port: 443
+  type: vless
+  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  servername: data5.inboxlv.app
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: 🇺🇸 美国 | USA 8
+  server: 172.236.252.162
+  port: 443
+  type: vmess
+  uuid: a7e26545-0fb8-4d50-94bc-3740d57a33e8
+  alterId: 0
+  cipher: auto
+  tls: false
+  alpn:
+  - ''
+  skip-cert-verify: true
   udp: true
 proxy-groups:
 - name: AUTO
@@ -68,42 +47,33 @@ proxy-groups:
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇱 荷兰 | NLD 5
-  - 🇳🇱 荷兰 | NLD 8
-  - 🇷🇺 俄罗斯 | RUS 5
-  - 🇺🇸 美国 | USA 5
+  - 🇯🇵 日本 | JPN 6
+  - 🇳🇱 荷兰 | NLD 4
+  - 🇺🇸 美国 | USA 8
 - name: PROTO-VLESS
   type: url-test
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇱 荷兰 | NLD 5
-  - 🇳🇱 荷兰 | NLD 8
-  - 🇷🇺 俄罗斯 | RUS 5
+  - 🇳🇱 荷兰 | NLD 4
 - name: PROTO-VMESS
   type: url-test
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 | USA 5
-- name: REGION-AF
+  - 🇯🇵 日本 | JPN 6
+  - 🇺🇸 美国 | USA 8
+- name: REGION-AS
   type: url-test
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇱 荷兰 | NLD 8
+  - 🇯🇵 日本 | JPN 6
 - name: REGION-EU
   type: url-test
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇱 荷兰 | NLD 5
-  - 🇷🇺 俄罗斯 | RUS 5
-- name: REGION-NA
-  type: url-test
-  url: https://cp.cloudflare.com/generate_204
-  interval: 300
-  proxies:
-  - 🇺🇸 美国 | USA 5
+  - 🇳🇱 荷兰 | NLD 4
 rules:
 - MATCH,AUTO

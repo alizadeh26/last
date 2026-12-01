@@ -4,23 +4,29 @@ allow-lan: true
 mode: Rule
 log-level: silent
 proxies:
-- name: 🇺🇸 美国 | USA 5
-  server: avgobeat.org
+- name: 🇯🇵 日本 | JPN 6
+  server: 116.206.92.180
   port: 443
   type: vmess
-  uuid: ee716238-0808-4db5-a6be-145dab475114
+  uuid: a7e26545-0fb8-4d50-94bc-3740d57a33e8
   alterId: 0
   cipher: auto
-  tls: true
+  tls: false
   alpn:
   - ''
   skip-cert-verify: true
-  servername: avgobeat.org
-  network: ws
-  ws-opts:
-    path: /linkvws
-    headers:
-      Host: avgobeat.org
+  udp: true
+- name: 🇺🇸 美国 | USA 8
+  server: 172.236.252.162
+  port: 443
+  type: vmess
+  uuid: a7e26545-0fb8-4d50-94bc-3740d57a33e8
+  alterId: 0
+  cipher: auto
+  tls: false
+  alpn:
+  - ''
+  skip-cert-verify: true
   udp: true
 proxy-groups:
 - name: AUTO
@@ -28,6 +34,7 @@ proxy-groups:
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 | USA 5
+  - 🇯🇵 日本 | JPN 6
+  - 🇺🇸 美国 | USA 8
 rules:
 - MATCH,AUTO
