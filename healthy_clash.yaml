@@ -4,42 +4,61 @@ allow-lan: true
 mode: Rule
 log-level: silent
 proxies:
-- name: 🇯🇵 日本 | JPN 6
-  server: 116.206.92.180
-  port: 443
-  type: vmess
-  uuid: a7e26545-0fb8-4d50-94bc-3740d57a33e8
-  alterId: 0
-  cipher: auto
-  tls: false
-  alpn:
-  - ''
-  skip-cert-verify: true
-  udp: true
-- name: 🇳🇱 荷兰 | NLD 4
-  server: data5.inboxlv.app
+- name: 🇪🇸 西班牙 | ESP 2
+  server: 4ad17eg.es17.h1clayd.shop
   port: 443
   type: vless
-  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+  uuid: 7937f0f7-a291-4947-82fc-8b2a8e279667
   tls: true
-  flow: xtls-rprx-vision
   reality-opts:
-    public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
-  servername: data5.inboxlv.app
+    public-key: ud8BcJMtSIoB7zwrLP_hF2eXyNI5i3rSqt8aX58nPxY
+    short-id: 4861a62f39181e33
+  servername: 4ad17eg.es17.h1clayd.shop
   client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: 7232d6f110bc
+  udp: true
+- name: 🇸🇬 新加坡 | SGP 2
+  server: free.server.darknetlk.com
+  port: 443
+  type: vless
+  uuid: 076799f8-d922-4bf1-805d-e758e6eb925f
+  tls: true
+  servername: aka.ms
+  client-fingerprint: chrome
   network: tcp
   udp: true
-- name: 🇺🇸 美国 | USA 8
-  server: 172.236.252.162
+- name: 🇺🇸 美国 | USA 24
+  server: US032012.westmgreen.com
   port: 443
   type: vmess
-  uuid: a7e26545-0fb8-4d50-94bc-3740d57a33e8
+  uuid: 1f371cc0-5ff1-484b-a79b-aa76feb7de77
   alterId: 0
   cipher: auto
-  tls: false
+  tls: true
   alpn:
   - ''
   skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /wes
+    headers:
+      Host: US032012.westmgreen.com
+  udp: true
+- name: 🇹🇷 土耳其 | TUR 3
+  server: 21fe89t.de35.h1clayd.shop
+  port: 443
+  type: vless
+  uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
+  tls: true
+  reality-opts:
+    public-key: h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do
+    short-id: e8ad90b7cad2ed75
+  servername: 21fe89t.de35.h1clayd.shop
+  client-fingerprint: firefox
+  network: tcp
   udp: true
 proxy-groups:
 - name: AUTO
@@ -47,33 +66,41 @@ proxy-groups:
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇯🇵 日本 | JPN 6
-  - 🇳🇱 荷兰 | NLD 4
-  - 🇺🇸 美国 | USA 8
+  - 🇪🇸 西班牙 | ESP 2
+  - 🇸🇬 新加坡 | SGP 2
+  - 🇺🇸 美国 | USA 24
+  - 🇹🇷 土耳其 | TUR 3
 - name: PROTO-VLESS
   type: url-test
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇱 荷兰 | NLD 4
+  - 🇪🇸 西班牙 | ESP 2
+  - 🇸🇬 新加坡 | SGP 2
+  - 🇹🇷 土耳其 | TUR 3
 - name: PROTO-VMESS
   type: url-test
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇯🇵 日本 | JPN 6
-  - 🇺🇸 美国 | USA 8
+  - 🇺🇸 美国 | USA 24
 - name: REGION-AS
   type: url-test
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇯🇵 日本 | JPN 6
+  - 🇸🇬 新加坡 | SGP 2
 - name: REGION-EU
   type: url-test
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇱 荷兰 | NLD 4
+  - 🇪🇸 西班牙 | ESP 2
+- name: REGION-NA
+  type: url-test
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  proxies:
+  - 🇺🇸 美国 | USA 24
 rules:
 - MATCH,AUTO
