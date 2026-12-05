@@ -4,7 +4,132 @@ allow-lan: true
 mode: Rule
 log-level: silent
 proxies:
-- name: 🇳🇱 荷兰 | NLD
+- name: 🇪🇸 西班牙 | ESP 3
+  server: mcsp.67resserv67.info
+  port: 443
+  type: vless
+  uuid: 85efb161-05b3-4329-a061-4a9acf11cd0c
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4
+    short-id: 29455a3a790acbd0
+  servername: mcsp.67resserv67.info
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: 🇩🇪 德国 | DEU 7
+  server: xray-c02-3pkt1e.cranl.net
+  port: 443
+  type: vless
+  uuid: 7c2e9f41-a6d8-4b3e-8f5c-2d19e6a4b370
+  tls: true
+  servername: xray-c02-3pkt1e.cranl.net
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: xray-c02-3pkt1e.cranl.net
+  udp: true
+- name: 🇳🇱 荷兰 | NLD 3
+  server: fcfb68g.nl28.nodegate.club
+  port: 443
+  type: vless
+  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  tls: true
+  reality-opts:
+    public-key: _3KAzl_eW7p1PXOdYMulQQvFTcXOv3UK9l3iZjCIlXs
+    short-id: 69168c6957418f5a
+  servername: fcfb68g.nl28.nodegate.club
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: 8cafe89a2a70
+  udp: true
+- name: 🇳🇱 荷兰 | NLD 4
+  server: 55661dt.nl9.hopnode.icu
+  port: 443
+  type: vless
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  tls: true
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
+  servername: 55661dt.nl9.hopnode.icu
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: 🇩🇪 德国 | DEU 6
+  server: a8083et.de21.nodegate.club
+  port: 443
+  type: vless
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  tls: true
+  reality-opts:
+    public-key: Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM
+    short-id: 39496c3904d5ab31
+  servername: a8083et.de21.nodegate.club
+  client-fingerprint: ios
+  network: tcp
+  udp: true
+- name: 🇵🇱 波兰 | POL 3
+  server: d6ae3ft.pl4.nodegate.club
+  port: 443
+  type: vless
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: Q5IWzeQE1M2PctmDG25MT_De3eMjeSryfUQR4mtsgw0
+    short-id: 187fa174c9540a27
+  servername: d6ae3ft.pl4.nodegate.club
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: 🇵🇱 波兰 | POL
+  server: a7dc6bg.pl7.nodegate.club
+  port: 443
+  type: vless
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  tls: true
+  reality-opts:
+    public-key: e_DBXMJpVp1FfGFvggVtOIrwXmQQQ7s7Hitd5qAah1U
+    short-id: 2e09998233273745
+  servername: a7dc6bg.pl7.nodegate.club
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: 🇩🇪 德国 | DEU 9
+  server: v6hn.mediastok.shop
+  port: 2411
+  type: vless
+  uuid: 71fc1517-a797-459d-9b01-ab495dbe17e6
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4
+    short-id: 85a933120af08de3
+  servername: v6hn.mediastok.shop
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: 🇺🇸 美国 | USA 3
+  server: guessable-turnpikes.cdn-content.com
+  port: 443
+  type: vless
+  uuid: 33ba1733-297d-4418-aa6e-be9e70054662
+  tls: true
+  servername: guessable-turnpikes.cdn-content.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: guessable-turnpikes.cdn-content.com
+  udp: true
+- name: 🇳🇱 荷兰 | NLD 8
   server: 185.134.203.106
   port: 443
   type: vless
@@ -18,12 +143,63 @@ proxies:
   client-fingerprint: firefox
   network: tcp
   udp: true
+- name: 🇸🇬 新加坡 | SGP 2
+  server: cdn.plumstatic.com
+  port: 443
+  type: vless
+  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+  tls: true
+  servername: cdn.plumstatic.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: cdn.plumstatic.com
+  udp: true
+- name: 🇺🇸 美国 | USA 10
+  server: 104.18.30.133
+  port: 8080
+  type: vless
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+  udp: true
+- name: 🇳🇱 荷兰 | NLD
+  server: nl.alpheratzz.org
+  port: 8443
+  type: vless
+  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
+  tls: true
+  alpn:
+  - h2
+  flow: xtls-rprx-vision
+  servername: api-v1-6b10251e.vmagnum.win
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
+  - 🇪🇸 西班牙 | ESP 3
+  - 🇩🇪 德国 | DEU 7
+  - 🇳🇱 荷兰 | NLD 3
+  - 🇳🇱 荷兰 | NLD 4
+  - 🇩🇪 德国 | DEU 6
+  - 🇵🇱 波兰 | POL 3
+  - 🇵🇱 波兰 | POL
+  - 🇩🇪 德国 | DEU 9
+  - 🇺🇸 美国 | USA 3
+  - 🇳🇱 荷兰 | NLD 8
+  - 🇸🇬 新加坡 | SGP 2
+  - 🇺🇸 美国 | USA 10
   - 🇳🇱 荷兰 | NLD
 rules:
 - MATCH,AUTO
