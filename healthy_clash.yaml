@@ -4,31 +4,132 @@ allow-lan: true
 mode: Rule
 log-level: silent
 proxies:
-- name: 🇳🇱 荷兰 | NLD 2
-  server: 8d3887t.nl25.h1clayd.shop
-  port: 443
-  type: vless
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-  tls: true
-  reality-opts:
-    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
-    short-id: 3c32e1d148f1b29c
-  servername: 8d3887t.nl25.h1clayd.shop
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: 🇵🇱 波兰 | POL
-  server: 666c5ax.pl7.nodegate.club
+- name: 🇨🇭 瑞士 | CHE 2
+  server: 6484e3g.ch3.nodegate.club
   port: 443
   type: vless
   uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
   tls: true
   reality-opts:
-    public-key: yNaYpFyMOz-IXCl_EeN5MNsjnfp7UD8Kln05HQbA90Q
-    short-id: 46ec3354b646c793
-  servername: 666c5ax.pl7.nodegate.club
+    public-key: KU7TWBmytfGqIiWd2aDB-3O4yvxy0hUevSCy0WKjOkI
+    short-id: f385d1e19e771e35
+  servername: 6484e3g.ch3.nodegate.club
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: fbc9077ac9ef
+  udp: true
+- name: 🇩🇪 德国 | DEU 8
+  server: ger10.starmy.store
+  port: 443
+  type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
+    short-id: 7a0120ca0e48b68d
+  servername: ger10.starmy.store
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: 🇨🇾 塞浦路斯 | CYP
+  server: e60764t.pl2.safetunn.shop
+  port: 443
+  type: vless
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  tls: true
+  reality-opts:
+    public-key: PELR6pxfhmhxKDgNzqGSF8TmZvlPs4qTzy6kPHcfDxU
+    short-id: e28362d4f89cc20d
+  servername: e60764t.pl2.safetunn.shop
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: 🇩🇪 德国 | DEU 6
+  server: e8024et.de34.nodegate.club
+  port: 443
+  type: vless
+  uuid: bce0bca0-e75a-466c-b660-911a0f656586
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: uWAyI2dQWyd0LuFqLKQk-odbuWTrsgKyf641WWd9tBc
+    short-id: c161c7fe4fbaa196
+  servername: e8024et.de34.nodegate.club
   client-fingerprint: firefox
   network: tcp
+  udp: true
+- name: 🇩🇪 德国 | DEU 9
+  server: c2a3fcg.de27.hopnode.icu
+  port: 443
+  type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  tls: true
+  reality-opts:
+    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
+    short-id: 54a479e84023e8c0
+  servername: c2a3fcg.de27.hopnode.icu
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: 7b9452553f64
+  udp: true
+- name: 🇱🇰 LK_52
+  server: 104.16.148.244
+  port: 8080
+  type: vless
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+  udp: true
+- name: 🇺🇸 美国 | USA 10
+  server: cdn2.plumstatic.com
+  port: 443
+  type: vless
+  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+  tls: true
+  servername: cdn2.plumstatic.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: cdn2.plumstatic.com
+  udp: true
+- name: 🇻🇳 越南 | VNM 2
+  server: xray-bzvhnc.cranl.net
+  port: 443
+  type: vless
+  uuid: 3f7a9c1e-5b2d-4e8a-9f3c-6d4b8a1e2f07
+  tls: true
+  servername: xray-bzvhnc.cranl.net
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: xray-bzvhnc.cranl.net
+  udp: true
+- name: 🇻🇳 越南 | VNM
+  server: xray-c02-3pkt1e.cranl.net
+  port: 443
+  type: vless
+  uuid: 7c2e9f41-a6d8-4b3e-8f5c-2d19e6a4b370
+  tls: true
+  servername: xray-c02-3pkt1e.cranl.net
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: xray-c02-3pkt1e.cranl.net
   udp: true
 proxy-groups:
 - name: AUTO
@@ -36,21 +137,35 @@ proxy-groups:
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇱 荷兰 | NLD 2
-  - 🇵🇱 波兰 | POL
+  - 🇨🇭 瑞士 | CHE 2
+  - 🇩🇪 德国 | DEU 8
+  - 🇨🇾 塞浦路斯 | CYP
+  - 🇩🇪 德国 | DEU 6
+  - 🇩🇪 德国 | DEU 9
+  - 🇱🇰 LK_52
+  - 🇺🇸 美国 | USA 10
+  - 🇻🇳 越南 | VNM 2
+  - 🇻🇳 越南 | VNM
 - name: PROTO-VLESS
   type: url-test
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇱 荷兰 | NLD 2
-  - 🇵🇱 波兰 | POL
+  - 🇨🇭 瑞士 | CHE 2
+  - 🇩🇪 德国 | DEU 8
+  - 🇨🇾 塞浦路斯 | CYP
+  - 🇩🇪 德国 | DEU 6
+  - 🇩🇪 德国 | DEU 9
+  - 🇱🇰 LK_52
+  - 🇺🇸 美国 | USA 10
+  - 🇻🇳 越南 | VNM 2
+  - 🇻🇳 越南 | VNM
 - name: REGION-EU
   type: url-test
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇱 荷兰 | NLD 2
-  - 🇵🇱 波兰 | POL
+  - 🇨🇭 瑞士 | CHE 2
+  - 🇩🇪 德国 | DEU 8
 rules:
 - MATCH,AUTO
