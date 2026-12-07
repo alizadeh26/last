@@ -4,21 +4,15 @@ allow-lan: true
 mode: Rule
 log-level: silent
 proxies:
-- name: 🇫🇷 法国 | FRA 3
-  server: fr3.starmy.store
-  port: 443
+- name: 🇬🇧 英国 | GBR
+  server: 57.129.131.200
+  port: 4443
   type: vless
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
-    short-id: ee91aef543760cea
-  servername: fr3.starmy.store
-  client-fingerprint: chrome
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+  tls: false
   network: tcp
   udp: true
-- name: 🇳🇱 荷兰 | NLD 8
+- name: 🇳🇱 荷兰 | NLD 2
   server: 185.134.203.106
   port: 443
   type: vless
@@ -32,13 +26,47 @@ proxies:
   client-fingerprint: firefox
   network: tcp
   udp: true
+- name: 🇵🇱 波兰 | POL 2
+  server: 4f008dg.pl9.nodegate.club
+  port: 443
+  type: vless
+  uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
+  tls: true
+  reality-opts:
+    public-key: k-gJmF2YZMvHT0BEhPwFwfggKar4SVwmven3j6PthEo
+    short-id: 5a315c38f545398e
+  servername: 4f008dg.pl9.nodegate.club
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: c93d46252fef
+  udp: true
+- name: 🇺🇸 美国 | USA 7
+  server: 3x.peanutblog.de5.net
+  port: 2083
+  type: vless
+  uuid: a81f80c6-b66a-475d-b7c2-bf6b959e8b91
+  tls: true
+  alpn:
+  - http/1.1
+  servername: 3x.peanutblog.de5.net
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /kjaiefjnamkc
+    headers:
+      Host: 3x.peanutblog.de5.net
+  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇫🇷 法国 | FRA 3
-  - 🇳🇱 荷兰 | NLD 8
+  - 🇬🇧 英国 | GBR
+  - 🇳🇱 荷兰 | NLD 2
+  - 🇵🇱 波兰 | POL 2
+  - 🇺🇸 美国 | USA 7
 rules:
 - MATCH,AUTO
