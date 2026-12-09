@@ -1,4 +1,2 @@
-trojan://5GLNLmNZFM@159.194.246.98:2095?allowInsecure=0&sni=159.194.246.98#%E7%91%9E%E5%85%B8_120709005+L0
-trojan://5GLNLmNZFM@159.194.246.98:2053?security=tls&sni=159.194.246.98#%E7%91%9E%E5%85%B8_120709003+L0
-trojan://5GLNLmNZFM@159.194.246.98:8443?allowInsecure=0&sni=159.194.246.98#%E7%91%9E%E5%85%B8_120709015+L0
-vless://400a220c-4092-4a6c-96e5-55d63d88eb67@13.143.137.15:31001?flow=xtls-rprx-vision&security=reality&sni=a7e9803d2255.j.cloudfront.hls.ttvnw.net&fp=firefox&pbk=2gPjlDKHzQ8r5bfg_m7ekyEOfyh16WxD21-1GZYISXc&sid=5bc6cbb663c9561d&type=tcp&headerType=none&host=a7e9803d2255.j.cloudfront.hls.ttvnw.net&path=/#🇺🇸 114 - US - VLESS/REALITY/PBK/SID/VISION/UTLS - 31001
+vless://ada7e824-5efe-46f9-bbe9-0568f7798800@82.202.180.133:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI&security=reality&sni=smart-api02.burevestnik.io&type=raw#🇷🇺 345 - RU - VLESS/RAW/REALITY/PBK/VISION/UTLS - 443
+vless://cc3fa73b-9971-4743-8990-d66ab5acf365@188.225.84.213:443?encryption=none&flow=xtls-rprx-vision&fp=edge&pbk=pIcp1aQHV9D-R2SO8bNRTz3hp1ErytFxsSiX59Ys3Rs&security=reality&sid=8c0c9c38452f4c74&sni=ok.ru&type=raw#🇷🇺 401 - RU - VLESS/RAW/REALITY/PBK/SID/VISION/UTLS - 443
