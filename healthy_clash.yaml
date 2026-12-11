@@ -4,45 +4,54 @@ allow-lan: true
 mode: Rule
 log-level: silent
 proxies:
-- name: 🇺🇸 美国 | USA 16
-  server: 8cc3e3t.us12.safetunn.shop
+- name: 🇩🇪 德国 | DEU 3
+  server: 89.124.251.222
   port: 443
   type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  uuid: 878050b0-db24-44a0-9a08-de346862eced
+  tls: false
+  packet-encoding: xudp
+  network: tcp
+  udp: true
+- name: 🇹🇷 土耳其 | TUR 2
+  server: b2f3fet.tr2.safetunn.shop
+  port: 443
+  type: vless
+  uuid: d3f69409-2298-4d9f-adf1-c90812f0bffa
   tls: true
-  flow: xtls-rprx-vision
   reality-opts:
-    public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
-    short-id: 0fce982486ad9e62
-  servername: 8cc3e3t.us12.safetunn.shop
+    public-key: Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE
+    short-id: 246659a22149b0bf
+  servername: b2f3fet.tr2.safetunn.shop
   client-fingerprint: firefox
   network: tcp
-- name: 🇺🇸 美国 | USA 20
-  server: a67a39g.us12.safetunn.shop
-  port: 443
-  type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  tls: true
-  reality-opts:
-    public-key: S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs
-    short-id: 28b99a1914c6d218
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: 27275890f08a
   udp: true
-- name: 🇺🇸 美国 | USA 37
-  server: 104.16.148.244
-  port: 8080
-  type: vless
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: 🇺🇸 美国 | USA 10
+  server: 107.172.3.234
+  port: 8443
+  type: vmess
+  uuid: f05aa8f7-2dea-41d8-abbe-425de0eca7dd
+  alterId: 0
+  cipher: auto
   tls: false
+  skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
+    path: /609f98eb5e487534
+  udp: true
+- name: 🇸🇪 瑞典 | SWE 2
+  server: 6d0d3ct.se5.h1clayd.shop
+  port: 443
+  type: vless
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  tls: true
+  packet-encoding: xudp
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: chrome
+  network: tcp
   udp: true
 proxy-groups:
 - name: AUTO
@@ -50,16 +59,36 @@ proxy-groups:
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 | USA 16
-  - 🇺🇸 美国 | USA 20
-  - 🇺🇸 美国 | USA 37
+  - 🇩🇪 德国 | DEU 3
+  - 🇹🇷 土耳其 | TUR 2
+  - 🇺🇸 美国 | USA 10
+  - 🇸🇪 瑞典 | SWE 2
 - name: PROTO-VLESS
   type: url-test
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 | USA 16
-  - 🇺🇸 美国 | USA 20
-  - 🇺🇸 美国 | USA 37
+  - 🇩🇪 德国 | DEU 3
+  - 🇹🇷 土耳其 | TUR 2
+  - 🇸🇪 瑞典 | SWE 2
+- name: PROTO-VMESS
+  type: url-test
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  proxies:
+  - 🇺🇸 美国 | USA 10
+- name: REGION-EU
+  type: url-test
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  proxies:
+  - 🇩🇪 德国 | DEU 3
+  - 🇹🇷 土耳其 | TUR 2
+- name: REGION-NA
+  type: url-test
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  proxies:
+  - 🇺🇸 美国 | USA 10
 rules:
 - MATCH,AUTO

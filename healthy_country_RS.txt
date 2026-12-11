@@ -1,1 +1,1 @@
-trojan://X00HagvwL8gQXNDAnsxsN8dv1_VdneEo@38.180.101.235:5443?security=tls&sni=rs.nebulaguard.org&alpn=h2,http/1.1&type=tcp&headerType=none#🇷🇸 18 - RS - Trojan/TLS - 5443
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?security=tls&sni=static-7wpa.sagereef.org&alpn=h2&fp=firefox&type=grpc&serviceName=mobile.api.Event&path=/#🇷🇸 243 - RS - VLESS/GRPC/TLS/UTLS - 443
