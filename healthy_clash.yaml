@@ -3,7 +3,214 @@ socks-port: 7891
 allow-lan: true
 mode: Rule
 log-level: silent
-proxies: []
-proxy-groups: []
+proxies:
+- name: 🇯🇵 日本 | JPN
+  server: saas.sin.fan
+  port: 80
+  type: vmess
+  uuid: 08d8a02f-115b-484b-8055-14983e4add13
+  alterId: 0
+  cipher: auto
+  tls: false
+  alpn:
+  - ''
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: 08d8a02f-115b-484b-8055-14983e4add13-vm
+    headers:
+      Host: cf5.634193.xyz
+  udp: true
+- name: 🇯🇵 日本 | JPN 3
+  server: JP032007.ssgreen.org
+  port: 443
+  type: vmess
+  uuid: e029b04a-411f-4ab6-be52-a69ae6c5f749
+  alterId: 0
+  cipher: auto
+  tls: true
+  alpn:
+  - ''
+  skip-cert-verify: true
+  servername: JP032007.ssgreen.org
+  network: ws
+  ws-opts:
+    path: /wes
+    headers:
+      Host: JP032007.ssgreen.org
+  udp: true
+- name: 🇺🇸 美国 | USA 3
+  server: US032020.ssgreen.org
+  port: 443
+  type: vmess
+  uuid: 440d8821-5ea0-4627-9e0b-f5401dec0c26
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: US032020.ssgreen.org
+  network: ws
+  ws-opts:
+    path: /wes
+    headers:
+      Host: US032020.ssgreen.org
+  udp: true
+- name: 🇺🇸 美国 | USA 4
+  server: US122208.ssgreen.org
+  port: 443
+  type: vmess
+  uuid: f88f838a-b5b3-4f43-b04e-477cfbfdb0ed
+  alterId: 0
+  cipher: auto
+  tls: true
+  alpn:
+  - ''
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /wes
+    headers:
+      Host: US122208.ssgreen.org
+  udp: true
+- name: 🇺🇸 美国 | USA 5
+  server: US122202.ssgreen.org
+  port: 443
+  type: vmess
+  uuid: 8c11be8d-8226-4965-ac32-6a85d43cb4be
+  alterId: 0
+  cipher: auto
+  tls: true
+  alpn:
+  - ''
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /wes
+    headers:
+      Host: US122202.ssgreen.org
+  udp: true
+- name: 🇺🇸 美国 | USA 11
+  server: US122206.ssgreen.org
+  port: 443
+  type: vmess
+  uuid: 1e098421-14bc-4ec7-abea-fb846e9d8b61
+  alterId: 0
+  cipher: auto
+  tls: true
+  alpn:
+  - ''
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /wes
+    headers:
+      Host: US122206.ssgreen.org
+  udp: true
+- name: 🇺🇸 美国 | USA 13
+  server: US122207.ssgreen.org
+  port: 443
+  type: vmess
+  uuid: 54f956c6-46f5-4f63-a677-25f9ae9d47cb
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: US122207.ssgreen.org
+  network: ws
+  ws-opts:
+    path: /wes
+    headers:
+      Host: US122207.ssgreen.org
+  udp: true
+- name: 🇺🇸 美国 | USA 7
+  server: JP032011.ssgreen.org
+  port: 443
+  type: vmess
+  uuid: 6bf2115b-3e69-43bb-9e83-6c27f62b7a71
+  alterId: 0
+  cipher: auto
+  tls: true
+  alpn:
+  - ''
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /wes
+    headers:
+      Host: JP032011.ssgreen.org
+  udp: true
+- name: 🇮🇱 以色列 | ISR
+  server: 3642abt.pl4.hopnode.icu
+  port: 443
+  type: vless
+  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
+  tls: true
+  reality-opts:
+    public-key: oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo
+    short-id: 1fd40b10222db7e5
+  servername: 3642abt.pl4.hopnode.icu
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: 🇵🇱 波兰 | POL
+  server: 9a7c6ct.msk5.hopnode.icu
+  port: 443
+  type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4
+    short-id: 2c88f347d4db6b6c
+  servername: 9a7c6ct.msk5.hopnode.icu
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+proxy-groups:
+- name: AUTO
+  type: url-test
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  proxies:
+  - 🇯🇵 日本 | JPN
+  - 🇯🇵 日本 | JPN 3
+  - 🇺🇸 美国 | USA 3
+  - 🇺🇸 美国 | USA 4
+  - 🇺🇸 美国 | USA 5
+  - 🇺🇸 美国 | USA 11
+  - 🇺🇸 美国 | USA 13
+  - 🇺🇸 美国 | USA 7
+  - 🇮🇱 以色列 | ISR
+  - 🇵🇱 波兰 | POL
+- name: PROTO-VLESS
+  type: url-test
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  proxies:
+  - 🇮🇱 以色列 | ISR
+  - 🇵🇱 波兰 | POL
+- name: PROTO-VMESS
+  type: url-test
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  proxies:
+  - 🇯🇵 日本 | JPN
+  - 🇯🇵 日本 | JPN 3
+  - 🇺🇸 美国 | USA 3
+  - 🇺🇸 美国 | USA 4
+  - 🇺🇸 美国 | USA 5
+  - 🇺🇸 美国 | USA 11
+  - 🇺🇸 美国 | USA 13
+  - 🇺🇸 美国 | USA 7
+- name: REGION-NA
+  type: url-test
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  proxies:
+  - 🇯🇵 日本 | JPN
+  - 🇯🇵 日本 | JPN 3
+  - 🇺🇸 美国 | USA 3
+  - 🇺🇸 美国 | USA 11
+  - 🇺🇸 美国 | USA 13
 rules:
 - MATCH,AUTO
