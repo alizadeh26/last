@@ -4,142 +4,87 @@ allow-lan: true
 mode: Rule
 log-level: silent
 proxies:
-- name: 🇯🇵 日本 | JPN
-  server: saas.sin.fan
-  port: 80
-  type: vmess
-  uuid: 08d8a02f-115b-484b-8055-14983e4add13
-  alterId: 0
-  cipher: auto
+- name: 🇫🇷 法国 | FRA 4
+  server: 104.252.89.227
+  port: 29498
+  type: vless
+  uuid: 2bc12f3e-bfa4-44f5-819c-dffb0c678400
   tls: false
-  alpn:
-  - ''
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: 08d8a02f-115b-484b-8055-14983e4add13-vm
-    headers:
-      Host: cf5.634193.xyz
+  network: tcp
   udp: true
-- name: 🇯🇵 日本 | JPN 3
-  server: JP032007.ssgreen.org
+- name: 🇩🇪 德国 | DEU
+  server: 71b840t.de40.hopnode.icu
   port: 443
-  type: vmess
-  uuid: e029b04a-411f-4ab6-be52-a69ae6c5f749
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: a083b3b6-40b2-4e56-9a3d-dec544126d22
   tls: true
-  alpn:
-  - ''
-  skip-cert-verify: true
-  servername: JP032007.ssgreen.org
-  network: ws
-  ws-opts:
-    path: /wes
-    headers:
-      Host: JP032007.ssgreen.org
+  packet-encoding: xudp
+  reality-opts:
+    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+    short-id: e572b6579ea525d4
+  servername: 71b840t.de40.hopnode.icu
+  client-fingerprint: firefox
+  network: tcp
   udp: true
-- name: 🇺🇸 美国 | USA 3
-  server: US032020.ssgreen.org
+- name: 🇳🇬 尼日利亚 | NGA 2
+  server: 35752dr.es1.hopnode.icu
+  port: 25330
+  type: vless
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
+    short-id: d5ecb7f638c7d229
+  servername: 35752dr.es1.hopnode.icu
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: 🇸🇪 瑞典 | SWE 3
+  server: 6d0d3ct.se5.h1clayd.shop
   port: 443
-  type: vmess
-  uuid: 440d8821-5ea0-4627-9e0b-f5401dec0c26
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
   tls: true
-  skip-cert-verify: true
-  servername: US032020.ssgreen.org
-  network: ws
-  ws-opts:
-    path: /wes
-    headers:
-      Host: US032020.ssgreen.org
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: chrome
+  network: tcp
   udp: true
-- name: 🇺🇸 美国 | USA 4
-  server: US122208.ssgreen.org
+- name: 🇮🇱 以色列 | ISR 2
+  server: a5f590g.nl9.hopnode.icu
   port: 443
-  type: vmess
-  uuid: f88f838a-b5b3-4f43-b04e-477cfbfdb0ed
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
   tls: true
-  alpn:
-  - ''
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /wes
-    headers:
-      Host: US122208.ssgreen.org
+  packet-encoding: xudp
+  reality-opts:
+    public-key: i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ
+    short-id: fc8e5fe34703dbb7
+  servername: a5f590g.nl9.hopnode.icu
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: 929bd1552ca3
   udp: true
-- name: 🇺🇸 美国 | USA 5
-  server: US122202.ssgreen.org
-  port: 443
-  type: vmess
-  uuid: 8c11be8d-8226-4965-ac32-6a85d43cb4be
-  alterId: 0
-  cipher: auto
+- name: 🇺🇸 美国 | USA 8
+  server: bd09cbr.nl10.hopnode.icu
+  port: 25360
+  type: vless
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
   tls: true
-  alpn:
-  - ''
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /wes
-    headers:
-      Host: US122202.ssgreen.org
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: pOneLCbZEMoNbjX2nPkckxRb0xRCH2IbFB7VW3iOc1k
+    short-id: 4a32765e4de4cfc9
+  servername: bd09cbr.nl10.hopnode.icu
+  client-fingerprint: firefox
+  network: tcp
   udp: true
-- name: 🇺🇸 美国 | USA 11
-  server: US122206.ssgreen.org
-  port: 443
-  type: vmess
-  uuid: 1e098421-14bc-4ec7-abea-fb846e9d8b61
-  alterId: 0
-  cipher: auto
-  tls: true
-  alpn:
-  - ''
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /wes
-    headers:
-      Host: US122206.ssgreen.org
-  udp: true
-- name: 🇺🇸 美国 | USA 13
-  server: US122207.ssgreen.org
-  port: 443
-  type: vmess
-  uuid: 54f956c6-46f5-4f63-a677-25f9ae9d47cb
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: US122207.ssgreen.org
-  network: ws
-  ws-opts:
-    path: /wes
-    headers:
-      Host: US122207.ssgreen.org
-  udp: true
-- name: 🇺🇸 美国 | USA 7
-  server: JP032011.ssgreen.org
-  port: 443
-  type: vmess
-  uuid: 6bf2115b-3e69-43bb-9e83-6c27f62b7a71
-  alterId: 0
-  cipher: auto
-  tls: true
-  alpn:
-  - ''
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /wes
-    headers:
-      Host: JP032011.ssgreen.org
-  udp: true
-- name: 🇮🇱 以色列 | ISR
+- name: 🇵🇱 波兰 | POL 2
   server: 3642abt.pl4.hopnode.icu
   port: 443
   type: vless
@@ -152,18 +97,31 @@ proxies:
   client-fingerprint: firefox
   network: tcp
   udp: true
-- name: 🇵🇱 波兰 | POL
-  server: 9a7c6ct.msk5.hopnode.icu
+- name: 🇮🇱 以色列 | ISR
+  server: 55661dt.nl9.hopnode.icu
   port: 443
   type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
   tls: true
-  flow: xtls-rprx-vision
+  packet-encoding: xudp
   reality-opts:
-    public-key: lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4
-    short-id: 2c88f347d4db6b6c
-  servername: 9a7c6ct.msk5.hopnode.icu
-  client-fingerprint: chrome
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
+  servername: 55661dt.nl9.hopnode.icu
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: 🇳🇱 荷兰 | NLD 5
+  server: 76574ct.nl8.h1clayd.click
+  port: 443
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  reality-opts:
+    public-key: 9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc
+    short-id: 2ca59bdc5121f921
+  servername: 76574ct.nl8.h1clayd.click
+  client-fingerprint: safari
   network: tcp
   udp: true
 proxy-groups:
@@ -172,45 +130,40 @@ proxy-groups:
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇯🇵 日本 | JPN
-  - 🇯🇵 日本 | JPN 3
-  - 🇺🇸 美国 | USA 3
-  - 🇺🇸 美国 | USA 4
-  - 🇺🇸 美国 | USA 5
-  - 🇺🇸 美国 | USA 11
-  - 🇺🇸 美国 | USA 13
-  - 🇺🇸 美国 | USA 7
+  - 🇫🇷 法国 | FRA 4
+  - 🇩🇪 德国 | DEU
+  - 🇳🇬 尼日利亚 | NGA 2
+  - 🇸🇪 瑞典 | SWE 3
+  - 🇮🇱 以色列 | ISR 2
+  - 🇺🇸 美国 | USA 8
+  - 🇵🇱 波兰 | POL 2
   - 🇮🇱 以色列 | ISR
-  - 🇵🇱 波兰 | POL
+  - 🇳🇱 荷兰 | NLD 5
 - name: PROTO-VLESS
   type: url-test
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
+  - 🇫🇷 法国 | FRA 4
+  - 🇩🇪 德国 | DEU
+  - 🇳🇬 尼日利亚 | NGA 2
+  - 🇸🇪 瑞典 | SWE 3
+  - 🇮🇱 以色列 | ISR 2
+  - 🇺🇸 美国 | USA 8
+  - 🇵🇱 波兰 | POL 2
   - 🇮🇱 以色列 | ISR
-  - 🇵🇱 波兰 | POL
-- name: PROTO-VMESS
+  - 🇳🇱 荷兰 | NLD 5
+- name: REGION-AS
   type: url-test
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇯🇵 日本 | JPN
-  - 🇯🇵 日本 | JPN 3
-  - 🇺🇸 美国 | USA 3
-  - 🇺🇸 美国 | USA 4
-  - 🇺🇸 美国 | USA 5
-  - 🇺🇸 美国 | USA 11
-  - 🇺🇸 美国 | USA 13
-  - 🇺🇸 美国 | USA 7
-- name: REGION-NA
+  - 🇩🇪 德国 | DEU
+- name: REGION-EU
   type: url-test
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇯🇵 日本 | JPN
-  - 🇯🇵 日本 | JPN 3
-  - 🇺🇸 美国 | USA 3
-  - 🇺🇸 美国 | USA 11
-  - 🇺🇸 美国 | USA 13
+  - 🇫🇷 法国 | FRA 4
 rules:
 - MATCH,AUTO
