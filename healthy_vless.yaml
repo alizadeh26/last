@@ -4,124 +4,48 @@ allow-lan: true
 mode: Rule
 log-level: silent
 proxies:
-- name: 🇫🇷 法国 | FRA 4
-  server: 104.252.89.227
-  port: 29498
-  type: vless
-  uuid: 2bc12f3e-bfa4-44f5-819c-dffb0c678400
-  tls: false
-  network: tcp
-  udp: true
-- name: 🇩🇪 德国 | DEU
-  server: 71b840t.de40.hopnode.icu
-  port: 443
-  type: vless
-  uuid: a083b3b6-40b2-4e56-9a3d-dec544126d22
-  tls: true
-  packet-encoding: xudp
-  reality-opts:
-    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
-    short-id: e572b6579ea525d4
-  servername: 71b840t.de40.hopnode.icu
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: 🇳🇬 尼日利亚 | NGA 2
-  server: 35752dr.es1.hopnode.icu
-  port: 25330
-  type: vless
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
-    short-id: d5ecb7f638c7d229
-  servername: 35752dr.es1.hopnode.icu
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: 🇸🇪 瑞典 | SWE 3
-  server: 6d0d3ct.se5.h1clayd.shop
-  port: 443
-  type: vless
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  tls: true
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-  servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇮🇱 以色列 | ISR 2
-  server: a5f590g.nl9.hopnode.icu
-  port: 443
-  type: vless
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  tls: true
-  packet-encoding: xudp
-  reality-opts:
-    public-key: i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ
-    short-id: fc8e5fe34703dbb7
-  servername: a5f590g.nl9.hopnode.icu
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: 929bd1552ca3
-  udp: true
-- name: 🇺🇸 美国 | USA 8
-  server: bd09cbr.nl10.hopnode.icu
-  port: 25360
-  type: vless
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: pOneLCbZEMoNbjX2nPkckxRb0xRCH2IbFB7VW3iOc1k
-    short-id: 4a32765e4de4cfc9
-  servername: bd09cbr.nl10.hopnode.icu
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: 🇵🇱 波兰 | POL 2
-  server: 3642abt.pl4.hopnode.icu
-  port: 443
-  type: vless
-  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
-  tls: true
-  reality-opts:
-    public-key: oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo
-    short-id: 1fd40b10222db7e5
-  servername: 3642abt.pl4.hopnode.icu
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: 🇮🇱 以色列 | ISR
-  server: 55661dt.nl9.hopnode.icu
-  port: 443
-  type: vless
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  tls: true
-  packet-encoding: xudp
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: e1fe01eaac657173
-  servername: 55661dt.nl9.hopnode.icu
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: 🇳🇱 荷兰 | NLD 5
-  server: 76574ct.nl8.h1clayd.click
+- name: 🇳🇱 荷兰 | NLD
+  server: 5d0319t.nl7.h1clayd.click
   port: 443
   type: vless
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   tls: true
   reality-opts:
-    public-key: 9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc
-    short-id: 2ca59bdc5121f921
-  servername: 76574ct.nl8.h1clayd.click
-  client-fingerprint: safari
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: 🇱🇾 LY_54
+  server: ec5a2bg.es2.hopnode.icu
+  port: 443
+  type: vless
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  tls: true
+  packet-encoding: xudp
+  reality-opts:
+    public-key: 1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8
+    short-id: 5bdc33e6167b1475
+  servername: ec5a2bg.es2.hopnode.icu
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: fbff9296e4c2
+  udp: true
+- name: 🇺🇸 美国 | USA 12
+  server: 8cc3e3t.us12.safetunn.shop
+  port: 443
+  type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
+    short-id: 0fce982486ad9e62
+  servername: 8cc3e3t.us12.safetunn.shop
+  client-fingerprint: firefox
   network: tcp
   udp: true
 proxy-groups:
@@ -130,14 +54,8 @@ proxy-groups:
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇫🇷 法国 | FRA 4
-  - 🇩🇪 德国 | DEU
-  - 🇳🇬 尼日利亚 | NGA 2
-  - 🇸🇪 瑞典 | SWE 3
-  - 🇮🇱 以色列 | ISR 2
-  - 🇺🇸 美国 | USA 8
-  - 🇵🇱 波兰 | POL 2
-  - 🇮🇱 以色列 | ISR
-  - 🇳🇱 荷兰 | NLD 5
+  - 🇳🇱 荷兰 | NLD
+  - 🇱🇾 LY_54
+  - 🇺🇸 美国 | USA 12
 rules:
 - MATCH,AUTO
