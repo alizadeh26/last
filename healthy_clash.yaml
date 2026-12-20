@@ -4,63 +4,89 @@ allow-lan: true
 mode: Rule
 log-level: silent
 proxies:
-- name: 🇨🇦 加拿大 | CAN 2
-  server: 178.93.212.72
+- name: 🇧🇪 比利时 | BEL 3
+  server: 188.191.111.49
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇭 瑞士 | CHE 2
+  server: 82.153.233.36
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇦 加拿大 | CAN 8
-  server: 178.93.212.99
+- name: 🇩🇪 德国 | DEU 2
+  server: 151.242.31.45
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 | DEU 3
-  server: 64.204.147.63
+- name: 🇩🇪 德国 | DEU 13
+  server: 64.204.147.36
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 | DEU 9
-  server: 64.204.147.117
+- name: 🇩🇪 德国 | DEU 14
+  server: 64.204.147.135
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 | ITA 2
-  server: 202.50.253.54
-  port: 2999
+- name: 🇩🇪 德国 | DEU 16
+  server: 151.242.31.72
+  port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 美国 | USA 2
-  server: 76.9.109.18
+  udp: true
+- name: 🇩🇪 德国 | DEU 20
+  server: 64.204.147.126
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 | ITA
+  server: 202.50.253.47
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 | ITA 4
-  server: 202.50.253.119
+  server: 202.50.253.101
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 美国 | USA 8
-  server: 62.169.132.9
+- name: 🇮🇹 意大利 | ITA 6
+  server: 202.50.253.27
+  port: 2999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 | ITA 5
+  server: 202.50.253.144
+  port: 2999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 美国 | USA 2
+  server: 158.173.6.209
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 美国 | USA 10
-  server: 76.9.109.81
+- name: 🇸🇪 瑞典 | SWE
+  server: 151.247.88.9
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬 新加坡 | SGP 3
-  server: 158.173.142.209
+  udp: true
+- name: 🇺🇸 美国 | USA 12
+  server: 40.27.216.81
   port: 19999
   type: ss
   cipher: aes-256-gcm
@@ -71,30 +97,50 @@ proxy-groups:
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇦 加拿大 | CAN 2
-  - 🇨🇦 加拿大 | CAN 8
-  - 🇩🇪 德国 | DEU 3
-  - 🇩🇪 德国 | DEU 9
-  - 🇮🇹 意大利 | ITA 2
-  - 🇺🇸 美国 | USA 2
+  - 🇧🇪 比利时 | BEL 3
+  - 🇨🇭 瑞士 | CHE 2
+  - 🇩🇪 德国 | DEU 2
+  - 🇩🇪 德国 | DEU 13
+  - 🇩🇪 德国 | DEU 14
+  - 🇩🇪 德国 | DEU 16
+  - 🇩🇪 德国 | DEU 20
+  - 🇮🇹 意大利 | ITA
   - 🇮🇹 意大利 | ITA 4
-  - 🇺🇸 美国 | USA 8
-  - 🇺🇸 美国 | USA 10
-  - 🇸🇬 新加坡 | SGP 3
+  - 🇮🇹 意大利 | ITA 6
+  - 🇮🇹 意大利 | ITA 5
+  - 🇺🇸 美国 | USA 2
+  - 🇸🇪 瑞典 | SWE
+  - 🇺🇸 美国 | USA 12
 - name: PROTO-SS
   type: url-test
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇦 加拿大 | CAN 2
-  - 🇨🇦 加拿大 | CAN 8
-  - 🇩🇪 德国 | DEU 3
-  - 🇩🇪 德国 | DEU 9
-  - 🇮🇹 意大利 | ITA 2
-  - 🇺🇸 美国 | USA 2
+  - 🇧🇪 比利时 | BEL 3
+  - 🇨🇭 瑞士 | CHE 2
+  - 🇩🇪 德国 | DEU 2
+  - 🇩🇪 德国 | DEU 13
+  - 🇩🇪 德国 | DEU 14
+  - 🇩🇪 德国 | DEU 16
+  - 🇩🇪 德国 | DEU 20
+  - 🇮🇹 意大利 | ITA
   - 🇮🇹 意大利 | ITA 4
-  - 🇺🇸 美国 | USA 8
-  - 🇺🇸 美国 | USA 10
-  - 🇸🇬 新加坡 | SGP 3
+  - 🇮🇹 意大利 | ITA 6
+  - 🇮🇹 意大利 | ITA 5
+  - 🇺🇸 美国 | USA 2
+  - 🇸🇪 瑞典 | SWE
+  - 🇺🇸 美国 | USA 12
+- name: REGION-EU
+  type: url-test
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  proxies:
+  - 🇮🇹 意大利 | ITA 5
+- name: REGION-NA
+  type: url-test
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  proxies:
+  - 🇧🇪 比利时 | BEL 3
 rules:
 - MATCH,AUTO
