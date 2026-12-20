@@ -5,108 +5,63 @@ mode: Rule
 log-level: silent
 proxies:
 - name: 🇨🇦 加拿大 | CAN
-  server: 178.93.212.117
+  server: 178.93.212.171
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇭 瑞士 | CHE 4
+  server: 82.153.233.9
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇦 加拿大 | CAN 4
-  server: 178.93.212.216
+- name: 🇩🇪 德国 | DEU
+  server: 64.204.147.45
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇦 加拿大 | CAN 5
-  server: 178.93.212.36
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士 | CHE 6
-  server: 82.153.233.27
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 | DEU 2
-  server: 82.153.62.154
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 | DEU 4
-  server: 151.242.31.63
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 | DEU 5
-  server: 82.153.62.117
+- name: 🇩🇪 德国 | DEU 6
+  server: 151.242.31.27
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇩🇪 德国 | DEU 10
-  server: 82.153.62.90
+  server: 151.242.31.36
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 德国 | DEU 12
-  server: 64.204.147.99
+- name: 🇩🇪 德国 | DEU 15
+  server: 64.204.147.9
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇪🇸 西班牙 | ESP 2
-  server: 151.247.78.45
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇮🇹 意大利 | ITA 2
-  server: 202.50.253.9
-  port: 2999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 | ITA 9
-  server: 202.50.253.81
+  server: 202.50.253.47
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 | ITA 8
-  server: 202.50.253.29
+- name: 🇮🇹 意大利 | ITA
+  server: 202.50.253.119
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪 瑞典 | SWE
-  server: 151.247.88.81
+- name: 🇺🇸 美国 | USA 4
+  server: 157.254.251.9
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国 | USA 11
-  server: 76.9.109.54
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 美国 | USA 10
-  server: 76.9.109.63
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬 新加坡 | SGP 2
-  server: 158.173.142.9
+- name: 🇺🇸 美国 | USA 6
+  server: 40.27.216.54
   port: 19999
   type: ss
   cipher: aes-256-gcm
@@ -118,56 +73,41 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇨🇦 加拿大 | CAN
-  - 🇨🇦 加拿大 | CAN 4
-  - 🇨🇦 加拿大 | CAN 5
-  - 🇨🇭 瑞士 | CHE 6
-  - 🇩🇪 德国 | DEU 2
-  - 🇩🇪 德国 | DEU 4
-  - 🇩🇪 德国 | DEU 5
+  - 🇨🇭 瑞士 | CHE 4
+  - 🇩🇪 德国 | DEU
+  - 🇩🇪 德国 | DEU 6
   - 🇩🇪 德国 | DEU 10
-  - 🇩🇪 德国 | DEU 12
-  - 🇪🇸 西班牙 | ESP 2
+  - 🇩🇪 德国 | DEU 15
   - 🇮🇹 意大利 | ITA 2
-  - 🇮🇹 意大利 | ITA 9
-  - 🇮🇹 意大利 | ITA 8
-  - 🇸🇪 瑞典 | SWE
-  - 🇺🇸 美国 | USA 11
-  - 🇺🇸 美国 | USA 10
-  - 🇸🇬 新加坡 | SGP 2
+  - 🇮🇹 意大利 | ITA
+  - 🇺🇸 美国 | USA 4
+  - 🇺🇸 美国 | USA 6
 - name: PROTO-SS
   type: url-test
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
   - 🇨🇦 加拿大 | CAN
-  - 🇨🇦 加拿大 | CAN 4
-  - 🇨🇦 加拿大 | CAN 5
-  - 🇨🇭 瑞士 | CHE 6
-  - 🇩🇪 德国 | DEU 2
-  - 🇩🇪 德国 | DEU 4
-  - 🇩🇪 德国 | DEU 5
+  - 🇨🇭 瑞士 | CHE 4
+  - 🇩🇪 德国 | DEU
+  - 🇩🇪 德国 | DEU 6
   - 🇩🇪 德国 | DEU 10
-  - 🇩🇪 德国 | DEU 12
-  - 🇪🇸 西班牙 | ESP 2
+  - 🇩🇪 德国 | DEU 15
   - 🇮🇹 意大利 | ITA 2
-  - 🇮🇹 意大利 | ITA 9
-  - 🇮🇹 意大利 | ITA 8
-  - 🇸🇪 瑞典 | SWE
-  - 🇺🇸 美国 | USA 11
-  - 🇺🇸 美国 | USA 10
-  - 🇸🇬 新加坡 | SGP 2
+  - 🇮🇹 意大利 | ITA
+  - 🇺🇸 美国 | USA 4
+  - 🇺🇸 美国 | USA 6
 - name: REGION-EU
   type: url-test
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇹 意大利 | ITA 2
+  - 🇨🇭 瑞士 | CHE 4
 - name: REGION-NA
   type: url-test
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
   - 🇨🇦 加拿大 | CAN
-  - 🇨🇦 加拿大 | CAN 4
 rules:
 - MATCH,AUTO
