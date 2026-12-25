@@ -4,16 +4,17 @@ allow-lan: true
 mode: Rule
 log-level: silent
 proxies:
-- name: 🇳🇱 荷兰 | NLD 4
-  server: 5d0319t.nl7.h1clayd.click
+- name: 🇩🇪 德国 | DEU 2
+  server: c3c488t.de27.hopnode.icu
   port: 443
   type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
   tls: true
+  packet-encoding: xudp
   reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-  servername: 5d0319t.nl7.h1clayd.click
+    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
+    short-id: 755b0495328ac861
+  servername: c3c488t.de27.hopnode.icu
   client-fingerprint: chrome
   network: tcp
   udp: true
@@ -23,6 +24,6 @@ proxy-groups:
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇱 荷兰 | NLD 4
+  - 🇩🇪 德国 | DEU 2
 rules:
 - MATCH,AUTO

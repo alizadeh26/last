@@ -4,34 +4,78 @@ allow-lan: true
 mode: Rule
 log-level: silent
 proxies:
-- name: 🇨🇦 加拿大 | CAN 2
-  server: 178.93.212.153
+- name: 🇧🇷 巴西 | BRA
+  server: 151.244.213.54
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 德国 | DEU 3
-  server: 151.242.31.108
+- name: 🇧🇷 巴西 | BRA 2
+  server: 151.244.213.9
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 | DEU 10
-  server: 108.133.99.62
+  udp: true
+- name: 🇧🇷 巴西 | BRA 9
+  server: 151.244.213.45
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 巴西 | BRA 7
+  server: 151.244.213.27
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 德国 | DEU 5
+  server: 82.153.62.145
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 德国 | DEU 13
+  server: 8.209.110.41
   port: 443
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
-  password: kmq6zlsEyoXAkqLs2SzKL71SljY2ZKNbdAs/th+y3io=
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: 🇮🇹 意大利 | ITA
-  server: 202.50.253.38
+- name: 🇩🇪 德国 | DEU 2
+  server: c3c488t.de27.hopnode.icu
+  port: 443
+  type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  tls: true
+  packet-encoding: xudp
+  reality-opts:
+    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
+    short-id: 755b0495328ac861
+  servername: c3c488t.de27.hopnode.icu
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: 🇺🇸 美国 | USA 3
+  server: 188.208.48.9
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇲🇽 墨西哥 | MEX
-  server: 178.93.231.9
+  udp: true
+- name: 🇸🇬 新加坡 | SGP 5
+  server: 91.124.168.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬 新加坡 | SGP 8
+  server: 91.124.168.9
   port: 19999
   type: ss
   cipher: aes-256-gcm
@@ -43,32 +87,48 @@ proxy-groups:
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇦 加拿大 | CAN 2
-  - 🇩🇪 德国 | DEU 3
-  - 🇩🇪 德国 | DEU 10
-  - 🇮🇹 意大利 | ITA
-  - 🇲🇽 墨西哥 | MEX
+  - 🇧🇷 巴西 | BRA
+  - 🇧🇷 巴西 | BRA 2
+  - 🇧🇷 巴西 | BRA 9
+  - 🇧🇷 巴西 | BRA 7
+  - 🇩🇪 德国 | DEU 5
+  - 🇩🇪 德国 | DEU 13
+  - 🇩🇪 德国 | DEU 2
+  - 🇺🇸 美国 | USA 3
+  - 🇸🇬 新加坡 | SGP 5
+  - 🇸🇬 新加坡 | SGP 8
 - name: PROTO-SS
   type: url-test
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇦 加拿大 | CAN 2
-  - 🇩🇪 德国 | DEU 3
-  - 🇩🇪 德国 | DEU 10
-  - 🇮🇹 意大利 | ITA
-  - 🇲🇽 墨西哥 | MEX
-- name: REGION-EU
+  - 🇧🇷 巴西 | BRA
+  - 🇧🇷 巴西 | BRA 2
+  - 🇧🇷 巴西 | BRA 9
+  - 🇧🇷 巴西 | BRA 7
+  - 🇩🇪 德国 | DEU 5
+  - 🇩🇪 德国 | DEU 13
+  - 🇺🇸 美国 | USA 3
+  - 🇸🇬 新加坡 | SGP 5
+  - 🇸🇬 新加坡 | SGP 8
+- name: PROTO-VLESS
   type: url-test
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇹 意大利 | ITA
-- name: REGION-NA
+  - 🇩🇪 德国 | DEU 2
+- name: REGION-AS
   type: url-test
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇦 加拿大 | CAN 2
+  - 🇸🇬 新加坡 | SGP 5
+- name: REGION-SA
+  type: url-test
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  proxies:
+  - 🇧🇷 巴西 | BRA
+  - 🇧🇷 巴西 | BRA 2
 rules:
 - MATCH,AUTO
