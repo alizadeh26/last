@@ -39,6 +39,13 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇺🇸 美国 | USA
+  server: 38.86.135.39
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -50,5 +57,6 @@ proxy-groups:
   - 🇧🇷 巴西 | BRA 3
   - 🇧🇷 巴西 | BRA 4
   - 🇩🇪 德国 | DEU
+  - 🇺🇸 美国 | USA
 rules:
 - MATCH,AUTO

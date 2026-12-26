@@ -25,6 +25,18 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇦🇺 澳大利亚 | AUS
+  server: 203.57.51.177
+  port: 8443
+  type: vless
+  uuid: cc6d1712-d08a-4462-b468-772f3aa772d9
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 203.57.51.177
+  udp: true
 - name: 🇧🇷 巴西 | BRA 4
   server: 151.244.213.9
   port: 19999
@@ -39,6 +51,51 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇺🇸 美国 | USA
+  server: 38.86.135.39
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国 | USA 3
+  server: 152.67.255.223
+  port: 443
+  type: vless
+  uuid: 21c3e20d-f0e2-4d6c-b489-bc8801686fed
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.67.255.223
+  udp: true
+- name: 🇺🇸 美国 | USA 2
+  server: 146.235.213.231
+  port: 8443
+  type: vless
+  uuid: 1a7bd342-f410-4d08-bd52-124ac97f01df
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 146.235.213.231
+  udp: true
+- name: 🇸🇪 瑞典 | SWE
+  server: 6d0d3ct.se5.h1clayd.shop
+  port: 443
+  type: vless
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  tls: true
+  packet-encoding: xudp
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -48,8 +105,13 @@ proxy-groups:
   - 🇧🇷 巴西 | BRA
   - 🇧🇷 巴西 | BRA 2
   - 🇧🇷 巴西 | BRA 3
+  - 🇦🇺 澳大利亚 | AUS
   - 🇧🇷 巴西 | BRA 4
   - 🇩🇪 德国 | DEU
+  - 🇺🇸 美国 | USA
+  - 🇺🇸 美国 | USA 3
+  - 🇺🇸 美国 | USA 2
+  - 🇸🇪 瑞典 | SWE
 - name: PROTO-SS
   type: url-test
   url: https://cp.cloudflare.com/generate_204
@@ -60,5 +122,28 @@ proxy-groups:
   - 🇧🇷 巴西 | BRA 3
   - 🇧🇷 巴西 | BRA 4
   - 🇩🇪 德国 | DEU
+  - 🇺🇸 美国 | USA
+- name: PROTO-VLESS
+  type: url-test
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  proxies:
+  - 🇦🇺 澳大利亚 | AUS
+  - 🇺🇸 美国 | USA 3
+  - 🇺🇸 美国 | USA 2
+  - 🇸🇪 瑞典 | SWE
+- name: REGION-EU
+  type: url-test
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  proxies:
+  - 🇸🇪 瑞典 | SWE
+- name: REGION-SA
+  type: url-test
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  proxies:
+  - 🇧🇷 巴西 | BRA
+  - 🇧🇷 巴西 | BRA 2
 rules:
 - MATCH,AUTO
