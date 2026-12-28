@@ -4,45 +4,32 @@ allow-lan: true
 mode: Rule
 log-level: silent
 proxies:
-- name: 🇩🇪 德国 | DEU 7
-  server: c2a3fcg.de27.hopnode.icu
+- name: 🇩🇪 德国 | DEU 4
+  server: hub.victoriamet.net
   port: 443
   type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  uuid: 3825dcb0-bc7e-4c8a-832e-b6d74c98e219
   tls: true
-  reality-opts:
-    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
-    short-id: 54a479e84023e8c0
-  servername: c2a3fcg.de27.hopnode.icu
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: 7b9452553f64
-  udp: true
-- name: 🇮🇱 以色列 | ISR
-  server: c3c488t.de27.hopnode.icu
-  port: 443
-  type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  tls: true
-  reality-opts:
-    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
-    short-id: 755b0495328ac861
-  servername: c3c488t.de27.hopnode.icu
+  alpn:
+  - http/1.1
+  servername: hub.victoriamet.net
   client-fingerprint: chrome
-  network: tcp
+  network: ws
+  ws-opts:
+    path: /gateway/v1/ws/0b9a45f442be0384dc7d896585f0f588
+    headers:
+      Host: hub.victoriamet.net
   udp: true
-- name: 🇸🇪 瑞典 | SWE
-  server: 6d0d3ct.se5.h1clayd.shop
-  port: 443
+- name: 🇸🇬 新加坡 | SGP
+  server: onhit.shalanax.com
+  port: 17490
   type: vless
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  uuid: 51d16b84-aa13-4150-9763-b2f517b4d776
   tls: true
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-  servername: 6d0d3ct.se5.h1clayd.shop
+  alpn:
+  - h2
+  - http/1.1
+  servername: www.microsoft.com
   client-fingerprint: chrome
   network: tcp
   udp: true
@@ -52,8 +39,7 @@ proxy-groups:
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇪 德国 | DEU 7
-  - 🇮🇱 以色列 | ISR
-  - 🇸🇪 瑞典 | SWE
+  - 🇩🇪 德国 | DEU 4
+  - 🇸🇬 新加坡 | SGP
 rules:
 - MATCH,AUTO
