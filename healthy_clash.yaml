@@ -4,31 +4,43 @@ allow-lan: true
 mode: Rule
 log-level: silent
 proxies:
-- name: 🇺🇸 美国 | USA
-  server: anecdotal-part.video-streams.org
-  port: 443
-  type: vless
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  tls: true
-  servername: anecdotal-part.video-streams.org
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: anecdotal-part.video-streams.org
-  udp: true
-- name: 🇹🇭 泰国 | THA
-  server: aisplay.ais.co.th
+- name: 🇪🇸 西班牙 | ESP
+  server: 51.49.159.228
   port: 80
   type: vless
-  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
+  uuid: ff1c539d-1ec9-43c6-855e-46167eed6a46
   tls: false
+  servername: 51.49.159.228
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: 🇭🇰 香港 | HKG 2
+  server: 47.86.198.75
+  port: 80
+  type: vmess
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /yay
+    path: /spn.html
     headers:
-      Host: d37bawnvqx75hf.cloudfront.net
+      Host: realname.chinatelecomhk.com
+  udp: true
+- name: 🇸🇬 新加坡 | SGP
+  server: 129.150.32.12
+  port: 20499
+  type: vless
+  uuid: 6e1af121-e1a6-4970-8c03-541c89b02d95
+  tls: false
+  packet-encoding: xudp
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 129.150.32.12
   udp: true
 proxy-groups:
 - name: AUTO
@@ -36,14 +48,33 @@ proxy-groups:
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 | USA
-  - 🇹🇭 泰国 | THA
+  - 🇪🇸 西班牙 | ESP
+  - 🇭🇰 香港 | HKG 2
+  - 🇸🇬 新加坡 | SGP
 - name: PROTO-VLESS
   type: url-test
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 | USA
-  - 🇹🇭 泰国 | THA
+  - 🇪🇸 西班牙 | ESP
+  - 🇸🇬 新加坡 | SGP
+- name: PROTO-VMESS
+  type: url-test
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  proxies:
+  - 🇭🇰 香港 | HKG 2
+- name: REGION-AS
+  type: url-test
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  proxies:
+  - 🇭🇰 香港 | HKG 2
+- name: REGION-EU
+  type: url-test
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  proxies:
+  - 🇪🇸 西班牙 | ESP
 rules:
 - MATCH,AUTO

@@ -4,22 +4,20 @@ allow-lan: true
 mode: Rule
 log-level: silent
 proxies:
-- name: 🇺🇸 美国 | USA 3
-  server: uk.vpn.guardxvpn.com
-  port: 22000
+- name: 🇭🇰 香港 | HKG 2
+  server: 47.86.198.75
+  port: 80
   type: vmess
-  uuid: 03a95d4a-94bc-4b8f-ae7f-8bd1909d5e7f
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
   alterId: 0
   cipher: auto
   tls: false
-  alpn:
-  - ''
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /vynox-uk-vmess-76d7de1b
+    path: /spn.html
     headers:
-      Host: uk.vpn.guardxvpn.com
+      Host: realname.chinatelecomhk.com
   udp: true
 proxy-groups:
 - name: AUTO
@@ -27,6 +25,6 @@ proxy-groups:
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 | USA 3
+  - 🇭🇰 香港 | HKG 2
 rules:
 - MATCH,AUTO
