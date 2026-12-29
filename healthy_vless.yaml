@@ -4,34 +4,31 @@ allow-lan: true
 mode: Rule
 log-level: silent
 proxies:
-- name: 🇩🇪 德国 | DEU 4
-  server: hub.victoriamet.net
+- name: 🇺🇸 美国 | USA
+  server: anecdotal-part.video-streams.org
   port: 443
   type: vless
-  uuid: 3825dcb0-bc7e-4c8a-832e-b6d74c98e219
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
   tls: true
-  alpn:
-  - http/1.1
-  servername: hub.victoriamet.net
+  servername: anecdotal-part.video-streams.org
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /gateway/v1/ws/0b9a45f442be0384dc7d896585f0f588
+    path: /ws
     headers:
-      Host: hub.victoriamet.net
+      Host: anecdotal-part.video-streams.org
   udp: true
-- name: 🇸🇬 新加坡 | SGP
-  server: onhit.shalanax.com
-  port: 17490
+- name: 🇹🇭 泰国 | THA
+  server: aisplay.ais.co.th
+  port: 80
   type: vless
-  uuid: 51d16b84-aa13-4150-9763-b2f517b4d776
-  tls: true
-  alpn:
-  - h2
-  - http/1.1
-  servername: www.microsoft.com
-  client-fingerprint: chrome
-  network: tcp
+  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
+  tls: false
+  network: ws
+  ws-opts:
+    path: /yay
+    headers:
+      Host: d37bawnvqx75hf.cloudfront.net
   udp: true
 proxy-groups:
 - name: AUTO
@@ -39,7 +36,7 @@ proxy-groups:
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇪 德国 | DEU 4
-  - 🇸🇬 新加坡 | SGP
+  - 🇺🇸 美国 | USA
+  - 🇹🇭 泰国 | THA
 rules:
 - MATCH,AUTO
