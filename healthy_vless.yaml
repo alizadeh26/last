@@ -4,7 +4,7 @@ allow-lan: true
 mode: Rule
 log-level: silent
 proxies:
-- name: 🇩🇪 德国 | DEU 9
+- name: 🇩🇪 德国 | DEU 2
   server: starling.antiviruses.cc
   port: 443
   type: vless
@@ -18,53 +18,12 @@ proxies:
   client-fingerprint: firefox
   network: tcp
   udp: true
-- name: 🇵🇱 波兰 | POL 2
-  server: plcdn-a1.msemse.ru
-  port: 443
-  type: vless
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
-    short-id: 58b281371fb21d07
-  servername: plcdn-a1.msemse.ru
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: 🇮🇹 意大利 | ITA
-  server: bl2-mwscloud.msemse.ru
-  port: 443
-  type: vless
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 0HXcSRZOjOMH10dPQu6G3ur1BGE3eOrCBeldf3LIym4
-    short-id: 165392389d994467
-  servername: bl2-mwscloud.msemse.ru
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: 🇩🇪 德国 | DEU 3
-  server: s.vnexjet.ir
-  port: 9443
-  type: vless
-  uuid: VnexVpn
-  tls: true
-  servername: s.vnexjet.ir
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇪 德国 | DEU 9
-  - 🇵🇱 波兰 | POL 2
-  - 🇮🇹 意大利 | ITA
-  - 🇩🇪 德国 | DEU 3
+  - 🇩🇪 德国 | DEU 2
 rules:
 - MATCH,AUTO
