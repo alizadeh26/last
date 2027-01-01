@@ -4,20 +4,23 @@ allow-lan: true
 mode: Rule
 log-level: silent
 proxies:
-- name: 🇭🇰 香港 | HKG 2
-  server: 47.86.198.75
-  port: 80
+- name: 🇸🇬 新加坡 | SGP
+  server: sg2.spread-dev.com
+  port: 8443
   type: vmess
-  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  uuid: aaaf53ab-27da-4957-b136-ccf2414db0a4
   alterId: 0
   cipher: auto
-  tls: false
+  tls: true
+  alpn:
+  - ''
   skip-cert-verify: true
+  servername: sg2.spread-dev.com
   network: ws
   ws-opts:
-    path: /spn.html
+    path: /a596c1dbbd730/
     headers:
-      Host: realname.chinatelecomhk.com
+      Host: sg2.spread-dev.com
   udp: true
 proxy-groups:
 - name: AUTO
@@ -25,6 +28,6 @@ proxy-groups:
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇰 香港 | HKG 2
+  - 🇸🇬 新加坡 | SGP
 rules:
 - MATCH,AUTO

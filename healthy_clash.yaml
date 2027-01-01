@@ -4,19 +4,49 @@ allow-lan: true
 mode: Rule
 log-level: silent
 proxies:
-- name: 🇩🇪 德国 | DEU 2
-  server: starling.antiviruses.cc
+- name: 🇰🇷 韩国 | KOR 2
+  server: 8.220.219.254
   port: 443
   type: vless
-  uuid: 9079c417-1540-4e4f-b405-e63aa4df7842
+  uuid: dc764d09-375d-4697-99cf-ffe6b3b01f96
+  tls: false
+  network: ws
+  ws-opts:
+    path: /ws
+  udp: true
+- name: 🇳🇱 荷兰 | NLD 2
+  server: 31691bg.nl19.velvetoak.icu
+  port: 443
+  type: vless
+  uuid: b1bf111a-d45f-4529-8461-c97ff9896513
   tls: true
-  flow: xtls-rprx-vision
   reality-opts:
-    public-key: JAnDjHKuc2biWdqqXD9nPtARVsR2oJ8DgqpTljhcfUM
-    short-id: 5483a67ef2a63f1a
-  servername: starling.antiviruses.cc
+    public-key: hEDeebXZg0sLXpfD3mXYxkQ4xD2ffv4dCRryiiYVAHk
+    short-id: 86f4d56626be8838
+  servername: 31691bg.nl19.velvetoak.icu
   client-fingerprint: firefox
-  network: tcp
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: 4086b823c830
+  udp: true
+- name: 🇸🇬 新加坡 | SGP
+  server: sg2.spread-dev.com
+  port: 8443
+  type: vmess
+  uuid: aaaf53ab-27da-4957-b136-ccf2414db0a4
+  alterId: 0
+  cipher: auto
+  tls: true
+  alpn:
+  - ''
+  skip-cert-verify: true
+  servername: sg2.spread-dev.com
+  network: ws
+  ws-opts:
+    path: /a596c1dbbd730/
+    headers:
+      Host: sg2.spread-dev.com
   udp: true
 proxy-groups:
 - name: AUTO
@@ -24,18 +54,33 @@ proxy-groups:
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇪 德国 | DEU 2
+  - 🇰🇷 韩国 | KOR 2
+  - 🇳🇱 荷兰 | NLD 2
+  - 🇸🇬 新加坡 | SGP
 - name: PROTO-VLESS
   type: url-test
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇪 德国 | DEU 2
+  - 🇰🇷 韩国 | KOR 2
+  - 🇳🇱 荷兰 | NLD 2
+- name: PROTO-VMESS
+  type: url-test
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  proxies:
+  - 🇸🇬 新加坡 | SGP
+- name: REGION-AS
+  type: url-test
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  proxies:
+  - 🇰🇷 韩国 | KOR 2
 - name: REGION-EU
   type: url-test
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇪 德国 | DEU 2
+  - 🇳🇱 荷兰 | NLD 2
 rules:
 - MATCH,AUTO
